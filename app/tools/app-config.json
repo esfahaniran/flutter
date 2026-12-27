@@ -1,0 +1,10 @@
+{
+  "name": "کافی‌نت همراه",
+  "packageName": "com.oryqen.myapp",
+  "features": [
+    "video",
+    "files"
+  ],
+  "schemes": [],
+  "allowNetwork": false
+}
